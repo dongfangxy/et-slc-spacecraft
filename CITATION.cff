@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this version of the simulation software and data."
+title: "Simulation code and data for Variable-Intensity Self-Learning Control Between Event-Triggered Commands for Spacecraft Attitude Tracking"
+type: software
+version: "1.0.0"
+date-released: "2026-12-17"
+repository-code: "https://github.com/dongfangxy/et-slc-spacecraft"
+license: MIT
+authors:
+  - family-names: Zhang
+    given-names: Chengxi
+    affiliation: Jiangnan University
+keywords:
+  - spacecraft attitude tracking
+  - self-learning control
+  - event-triggered control
+  - actuator torque limits

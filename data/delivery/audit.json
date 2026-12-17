@@ -1,0 +1,446 @@
+{
+  "Hold": {
+    "angle_rms": {
+      "mean": 8.433776558904558,
+      "min": 7.680944900526062,
+      "max": 9.195896319426573,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.5521105140180893
+    },
+    "tail_rms": {
+      "mean": 0.031177157279551383,
+      "min": 0.023274617437879386,
+      "max": 0.04143137797282565,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 81.08946076120668
+    },
+    "packets": {
+      "mean": 218.3125,
+      "min": 208.0,
+      "max": 233.0,
+      "ET_SLC_lower": 63,
+      "ET_SLC_higher": 1,
+      "mean_reduction_percent": 1.8465502433438252
+    },
+    "Ju": {
+      "mean": 8.878889579071394,
+      "min": 8.340392322206252,
+      "max": 9.638718243526414,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 1.5939178046291969
+    },
+    "Ja": {
+      "mean": 7.903124066149063,
+      "min": 7.419700691366035,
+      "max": 8.585017331708105,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 1.4769441597254351
+    },
+    "tv": {
+      "mean": 7.84688768980193,
+      "min": 7.563083606560849,
+      "max": 8.144846841211834,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -43.924819870863494
+    },
+    "request_peak": {
+      "mean": 0.9775433951644059,
+      "min": 0.9775433951644059,
+      "max": 0.9775433951644059,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 2.050396961285994
+    },
+    "max_update_in_joined_or_held_signal": {
+      "mean": 0.19295399836397356,
+      "min": 0.18314665605916414,
+      "max": 0.2048578092847695,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 100.0
+    },
+    "motor_error": {
+      "mean": 6.800116025829084e-16,
+      "min": 5.551115123125783e-16,
+      "max": 7.771561172376096e-16,
+      "ET_SLC_lower": 43,
+      "ET_SLC_higher": 4,
+      "mean_reduction_percent": 9.948979591836737
+    }
+  },
+  "Join": {
+    "angle_rms": {
+      "mean": 8.480042860549686,
+      "min": 7.722723270545726,
+      "max": 9.246663046180705,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.003507829739413104
+    },
+    "tail_rms": {
+      "mean": 0.031191211619163474,
+      "min": 0.023219448669026588,
+      "max": 0.0416952177512269,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 81.09798159534274
+    },
+    "packets": {
+      "mean": 214.90625,
+      "min": 205.0,
+      "max": 228.0,
+      "ET_SLC_lower": 33,
+      "ET_SLC_higher": 14,
+      "mean_reduction_percent": 0.29082448742183686
+    },
+    "Ju": {
+      "mean": 8.73651722528469,
+      "min": 8.205974298996539,
+      "max": 9.481840476758927,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.009731016497727119
+    },
+    "Ja": {
+      "mean": 7.785646033448946,
+      "min": 7.3095455427436065,
+      "max": 8.454612569841544,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.009675540938247629
+    },
+    "tv": {
+      "mean": 10.586752758285122,
+      "min": 10.353311861982078,
+      "max": 10.858290193666145,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -6.6768935751151615
+    },
+    "request_peak": {
+      "mean": 0.9571715028965891,
+      "min": 0.9571715028965891,
+      "max": 0.9571715028965891,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.034306516347393234
+    },
+    "max_update_in_joined_or_held_signal": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": null
+    },
+    "motor_error": {
+      "mean": 6.245004513516506e-16,
+      "min": 5.551115123125783e-16,
+      "max": 7.771561172376096e-16,
+      "ET_SLC_lower": 24,
+      "ET_SLC_higher": 14,
+      "mean_reduction_percent": 1.9444444444444486
+    }
+  },
+  "Safe": {
+    "angle_rms": {
+      "mean": 8.464727557444103,
+      "min": 7.709257025842534,
+      "max": 9.229085997300109,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.18444502159116194
+    },
+    "tail_rms": {
+      "mean": 0.030515004127188668,
+      "min": 0.02351554739636359,
+      "max": 0.04059141024288627,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 80.67911596434364
+    },
+    "packets": {
+      "mean": 198.3125,
+      "min": 190.0,
+      "max": 210.0,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -8.052316419792005
+    },
+    "Ju": {
+      "mean": 8.893873986447598,
+      "min": 8.351229124462128,
+      "max": 9.656140860015,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 1.7597124657811936
+    },
+    "Ja": {
+      "mean": 7.9260198209195245,
+      "min": 7.439084512011865,
+      "max": 8.61030126101459,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 1.7615459872154071
+    },
+    "tv": {
+      "mean": 11.944111578767544,
+      "min": 11.654733984063101,
+      "max": 12.248385358655407,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 5.446136378259414
+    },
+    "request_peak": {
+      "mean": 0.975806525413945,
+      "min": 0.9754679996252028,
+      "max": 0.9760239483929984,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 1.8760532792580054
+    },
+    "max_update_in_joined_or_held_signal": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": null
+    },
+    "motor_error": {
+      "mean": 6.765421556309548e-16,
+      "min": 5.551115123125783e-16,
+      "max": 7.771561172376096e-16,
+      "ET_SLC_lower": 40,
+      "ET_SLC_higher": 3,
+      "mean_reduction_percent": 9.487179487179487
+    }
+  },
+  "PI": {
+    "angle_rms": {
+      "mean": 8.507868237993549,
+      "min": 7.7525902699438225,
+      "max": 9.273507830206823,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.32355827815425675
+    },
+    "tail_rms": {
+      "mean": 0.004494259392212782,
+      "min": 0.004137517395071759,
+      "max": 0.004814039847878079,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -31.184429877489748
+    },
+    "packets": {
+      "mean": 226.59375,
+      "min": 215.0,
+      "max": 237.0,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 5.433733278168528
+    },
+    "Ju": {
+      "mean": 9.292482243609886,
+      "min": 8.72634769984767,
+      "max": 10.103796210746939,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 5.973806049233065
+    },
+    "Ja": {
+      "mean": 8.275284364057534,
+      "min": 7.767333706029848,
+      "max": 9.003326193472972,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 5.90777314387786
+    },
+    "tv": {
+      "mean": 9.17511167572745,
+      "min": 8.853594469353977,
+      "max": 9.449660733606299,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -23.089716748553624
+    },
+    "request_peak": {
+      "mean": 0.9775433951644059,
+      "min": 0.9775433951644059,
+      "max": 0.9775433951644059,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 2.050396961285994
+    },
+    "max_update_in_joined_or_held_signal": {
+      "mean": 0.16522790572619828,
+      "min": 0.147825843467286,
+      "max": 0.19379195834587026,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 100.0
+    },
+    "motor_error": {
+      "mean": 6.696032617270475e-16,
+      "min": 5.551115123125783e-16,
+      "max": 7.771561172376096e-16,
+      "ET_SLC_lower": 37,
+      "ET_SLC_higher": 3,
+      "mean_reduction_percent": 8.549222797927458
+    }
+  },
+  "PIjoin": {
+    "angle_rms": {
+      "mean": 8.554077097920482,
+      "min": 7.7945746751081435,
+      "max": 9.322565128570453,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.8620073335946832
+    },
+    "tail_rms": {
+      "mean": 0.0045355780243378566,
+      "min": 0.004137133548347234,
+      "max": 0.004898328463224833,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -29.98935371088869
+    },
+    "packets": {
+      "mean": 225.859375,
+      "min": 218.0,
+      "max": 239.0,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 5.126253891387067
+    },
+    "Ju": {
+      "mean": 9.153508386791255,
+      "min": 8.596249492973861,
+      "max": 9.947690637240365,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 4.546246007427579
+    },
+    "Ja": {
+      "mean": 8.160685354421389,
+      "min": 7.660672010300387,
+      "max": 8.873539807271934,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 4.586453237048104
+    },
+    "tv": {
+      "mean": 12.039504641444633,
+      "min": 11.784802609843702,
+      "max": 12.404039999740963,
+      "ET_SLC_lower": 64,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 6.195318583628573
+    },
+    "request_peak": {
+      "mean": 0.9571715028965891,
+      "min": 0.9571715028965891,
+      "max": 0.9571715028965891,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 64,
+      "mean_reduction_percent": -0.034306516347393234
+    },
+    "max_update_in_joined_or_held_signal": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": null
+    },
+    "motor_error": {
+      "mean": 6.314393452555578e-16,
+      "min": 5.551115123125783e-16,
+      "max": 7.771561172376096e-16,
+      "ET_SLC_lower": 25,
+      "ET_SLC_higher": 16,
+      "mean_reduction_percent": 3.0219780219780223
+    }
+  },
+  "Learn": {
+    "angle_rms": {
+      "mean": 8.480340326015064,
+      "min": 7.723053925904088,
+      "max": 9.246895924646335,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "tail_rms": {
+      "mean": 0.005895768560889874,
+      "min": 0.005023188188357981,
+      "max": 0.006898410537439234,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "packets": {
+      "mean": 214.28125,
+      "min": 206.0,
+      "max": 228.0,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "Ju": {
+      "mean": 8.73736737721721,
+      "min": 8.20698594052967,
+      "max": 9.482617792885573,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "Ja": {
+      "mean": 7.786399336818219,
+      "min": 7.310474514553701,
+      "max": 8.45530565588065,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "tv": {
+      "mean": 11.29361897301639,
+      "min": 11.01405616141652,
+      "max": 11.563193640984611,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "request_peak": {
+      "mean": 0.957499875094703,
+      "min": 0.9574998750947031,
+      "max": 0.9574998750947031,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    },
+    "max_update_in_joined_or_held_signal": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": null
+    },
+    "motor_error": {
+      "mean": 6.123573870198129e-16,
+      "min": 5.551115123125783e-16,
+      "max": 7.771561172376096e-16,
+      "ET_SLC_lower": 0,
+      "ET_SLC_higher": 0,
+      "mean_reduction_percent": 0.0
+    }
+  }
+}

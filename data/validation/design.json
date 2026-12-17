@@ -1,0 +1,35 @@
+{
+  "Hold": {
+    "method": "Hold",
+    "K": 64,
+    "delta": 0.008
+  },
+  "Join": {
+    "method": "Join",
+    "K": 64,
+    "delta": 0.008
+  },
+  "Safe": {
+    "method": "Safe",
+    "K": 64,
+    "delta": 0.016
+  },
+  "PI": {
+    "method": "PI",
+    "K": 64,
+    "ki": 72,
+    "delta": 0.008
+  },
+  "PIjoin": {
+    "method": "PIjoin",
+    "K": 64,
+    "ki": 72,
+    "delta": 0.008
+  },
+  "Learn": {
+    "method": "Learn",
+    "K": 64,
+    "delta": 0.008,
+    "rho": 0.98
+  }
+}
