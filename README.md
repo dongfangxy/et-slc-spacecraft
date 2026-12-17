@@ -1,6 +1,10 @@
 # Self-learning between event-triggered spacecraft commands
 
-Simulation code and synthetic data for **Variable-Intensity Self-Learning Control Between Event-Triggered Commands for Spacecraft Attitude Tracking**, by Chengxi Zhang, Jiangnan University. This repository contains the numerical experiments for the manuscript. It includes no telemetry or flight software.
+**Variable-Intensity Self-Learning Control Between Event-Triggered Commands for Spacecraft Attitude Tracking**
+
+Chengxi Zhang, Quan Li, Mingzhe Dai, Jin Wu, and Dezhi Xu
+
+Submitted to *Aerospace Science and Technology* on 17 December 2026. The manuscript uses [version 1.0.0](https://github.com/dongfangxy/et-slc-spacecraft/tree/v1.0.0) of the simulation code and synthetic data. This repository contains no telemetry or flight software.
 
 The controller transmits bounded feedback corrections at events. Between events, the actuator follows a stored nominal torque and uses a past correction to update its request. A direct map reduces the learning intensity for large corrections. The torque reserve applies to bounded commands. The local tracking bound assumes ideal actuation.
 
@@ -47,4 +51,4 @@ Relative to ET-ZOH, ET-SLC reduced the final 20 s angle RMS and the integral of 
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) or [BibTeX](CITATION.bib) to cite the software and data at [v1.0.0](https://github.com/dongfangxy/et-slc-spacecraft/tree/v1.0.0). The paper is a manuscript in preparation. The archive uses the [MIT License](LICENSE).
+Cite the submitted manuscript for the control method. If you reuse the code or data, also cite the software release. [CITATION.bib](CITATION.bib) contains separate entries for both. [CITATION.cff](CITATION.cff) identifies the software and its associated manuscript. The code and data are available under the [MIT License](LICENSE).
